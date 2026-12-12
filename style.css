@@ -1,35 +1,45 @@
 :root {
+  /* Dark mode (teal on near-black) */
   color-scheme: dark;
-  --bg: #0c1424;
-  --surface: #132239;
-  --surface-hover: #182a43;
-  --text: #e8f0fa;
-  --muted: #9cacbf;
-  --subtle: #75869e;
-  --accent: #64ddce;
-  --accent-2: #86a6ff;
-  --border: rgba(158, 180, 208, 0.13);
-  --chip-bg: rgba(100, 221, 206, 0.09);
-  --hover: rgba(145, 177, 214, 0.075);
-  --shadow: 0 22px 55px rgba(1, 8, 22, 0.12);
-  --line: rgba(141, 170, 205, 0.42);
+  --bg: #141615;
+  --grid: rgba(255, 255, 255, 0.04);
+  --surface: #1d201f;
+  --surface-hover: #232726;
+  --text: #f2f1ee;
+  --muted: #c4c2bd;
+  --subtle: #9a9893;
+  --accent: #2cc2ab;
+  --accent-2: #2cc2ab;
+  --accent-ink: #0b1513;
+  --border: rgba(242, 241, 238, 0.16);
+  --outline: #f2f1ee;
+  --chip-bg: rgba(44, 194, 171, 0.12);
+  --hover: rgba(44, 194, 171, 0.07);
+  --shadow-color: #2cc2ab;
+  --shadow: 0 14px 30px rgba(0, 0, 0, 0.3);
+  --line: rgba(242, 241, 238, 0.4);
 }
 
 :root[data-theme="light"] {
+  /* Light mode: warm grey with a faint grid, near-black ink, teal accent */
   color-scheme: light;
-  --bg: #f8faff;
-  --surface: #fff;
-  --surface-hover: #f0f5fc;
-  --text: #1a2b41;
-  --muted: #52657c;
-  --subtle: #61758e;
-  --accent: #136e78;
-  --accent-2: #3859c5;
-  --border: rgba(52, 84, 128, 0.14);
-  --chip-bg: rgba(19, 110, 120, 0.075);
-  --hover: rgba(65, 111, 168, 0.07);
-  --shadow: 0 22px 55px rgba(18, 50, 99, 0.07);
-  --line: rgba(64, 96, 137, 0.4);
+  --bg: #e8e6e1;
+  --grid: rgba(0, 0, 0, 0.045);
+  --surface: #f1efeb;
+  --surface-hover: #f7f6f3;
+  --text: #111111;
+  --muted: #3d3d3d;
+  --subtle: #666666;
+  --accent: #1a9483;
+  --accent-2: #1a9483;
+  --accent-ink: #ffffff;
+  --border: rgba(17, 17, 17, 0.16);
+  --outline: #111111;
+  --chip-bg: #f1efeb;
+  --hover: rgba(255, 255, 255, 0.45);
+  --shadow-color: #111111;
+  --shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+  --line: rgba(17, 17, 17, 0.45);
 }
 
 *,
@@ -79,7 +89,7 @@ a:focus-visible {
 }
 
 ::selection {
-  background: rgba(100, 221, 206, 0.35);
+  background: rgba(26, 148, 131, 0.3);
   color: var(--text);
 }
 
@@ -897,5 +907,276 @@ a:focus-visible {
 @media (max-width: 850px) {
   .desktop-controls {
     display: none;
+  }
+}
+
+/* =========================================================
+   Bold outlined style: grid background, black outlines,
+   hard offset shadows, monospace labels.
+   ========================================================= */
+body {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.site-layout::before {
+  display: none; /* remove the blue cursor glow */
+}
+
+.name {
+  font-weight: 850;
+  letter-spacing: -0.05em;
+}
+
+/* Monospace uppercase labels */
+.section-number,
+.timeline-meta,
+.work-index,
+.work-kicker,
+.status,
+.tags span,
+.sidebar-caption,
+.lang-control button,
+.side-nav a {
+  font-family: "Space Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+.side-nav a,
+.tags span,
+.sidebar-caption {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.section-heading h2 {
+  font-weight: 850;
+  letter-spacing: -0.03em;
+}
+
+/* Chips: outlined pills with offset shadow */
+.tags {
+  gap: 0.55rem;
+}
+.tags span {
+  color: var(--text);
+  background: var(--chip-bg);
+  border: 2px solid var(--outline);
+  box-shadow: 2px 2px 0 var(--shadow-color);
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 0.22rem 0.7rem;
+}
+
+.status {
+  color: var(--text);
+  border: 2px dashed var(--outline);
+}
+
+/* Controls: language switch, theme and menu buttons */
+.lang-control,
+.icon-button {
+  border: 2px solid var(--outline);
+  background: var(--surface);
+  box-shadow: 3px 3px 0 var(--shadow-color);
+}
+.lang-control button[aria-pressed="true"] {
+  color: var(--accent-ink);
+  background: var(--accent);
+}
+.desktop-controls {
+  background: transparent;
+}
+
+/* Social icons as outlined squares */
+.quick-links a {
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 2px solid var(--outline);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 3px 3px 0 var(--shadow-color);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.quick-links a:hover {
+  color: var(--text);
+  background: var(--accent);
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--shadow-color);
+}
+
+/* Experience / education rows: card on hover */
+.timeline-row {
+  padding: 1rem 1.1rem;
+  border: 2px solid transparent;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+.timeline-row:hover {
+  background: var(--surface);
+  border-color: var(--outline);
+  box-shadow: 5px 5px 0 var(--shadow-color);
+  transform: translate(-2px, -2px);
+}
+
+/* Projects: always shown as outlined cards */
+.work-list {
+  gap: 1.4rem;
+}
+.work-row,
+.work-row:first-child {
+  padding: 1.4rem 1.3rem;
+  border: 2px solid var(--outline);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: 5px 5px 0 var(--shadow-color);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.work-row:hover {
+  background: var(--surface);
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 var(--shadow-color);
+}
+.work-row:hover h3 {
+  color: var(--text);
+}
+.work-index {
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 2px solid var(--outline);
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+/* Project links as outlined buttons */
+.project-link {
+  padding: 0.5rem 0.95rem;
+  border: 2px solid var(--outline);
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+  box-shadow: 3px 3px 0 var(--shadow-color);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.project-link:hover {
+  color: var(--accent-ink);
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--shadow-color);
+}
+
+/* "Download CV" in the side nav as a teal button */
+.side-nav a[data-cv-download] {
+  width: max-content;
+  margin-top: 0.6rem;
+  padding: 0.55rem 1rem;
+  border: 2px solid var(--outline);
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  box-shadow: 3px 3px 0 var(--shadow-color);
+}
+.side-nav a[data-cv-download] .rule {
+  display: none;
+}
+.side-nav a[data-cv-download]:hover {
+  color: var(--accent-ink);
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--shadow-color);
+}
+
+.footer {
+  border-top: 2px solid var(--outline);
+}
+
+@media (max-width: 850px) {
+  .mobile-header {
+    border-bottom: 2px solid var(--outline) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-row:hover,
+  .work-row:hover,
+  .quick-links a:hover,
+  .project-link:hover,
+  .side-nav a[data-cv-download]:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 850px) {
+  .timeline-row,
+  .timeline-row:hover {
+    padding-inline: 0;
+    background: transparent;
+    border-color: transparent;
+    box-shadow: none;
+    transform: none;
+  }
+}
+
+/* Social links with inline SVG icons and labels */
+.icon {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+}
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.quick-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: auto;
+  height: auto;
+  padding: 0.55rem 0.9rem;
+  font-family: "Space Mono", ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.project-link .icon {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+/* Compact Skills section */
+#skills .timeline-row {
+  margin: 0 0 0.35rem;
+  padding: 0.45rem 0.6rem;
+  gap: 1rem;
+  align-items: center;
+}
+#skills .timeline-row:hover {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  transform: none;
+}
+#skills .timeline-meta {
+  padding-top: 0;
+}
+#skills .tags {
+  margin-top: 0;
+  gap: 0.45rem;
+}
+@media (max-width: 850px) {
+  #skills .timeline-row {
+    padding-inline: 0;
+    gap: 0.4rem;
+    margin-bottom: 0.6rem;
   }
 }

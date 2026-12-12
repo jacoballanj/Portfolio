@@ -7,35 +7,35 @@ const CONTACT = {
 const translations = {
   en: {
     skip: "Skip to content",
-    role: "Business Informatics & Software Development",
-    intro: "Connecting business insight with technology.",
+    role: "Software & Business Technology",
+    intro: "Building software that solves real business problems.",
     navAbout: "About",
     navExperience: "Experience",
     navEducation: "Education",
     navProjects: "Projects",  
     navCV: "Download CV",
-    basedIn: "Based in Austria · Open to opportunities",
+    basedIn: "Based in Linz, Austria · Open to tech and IT/business roles",
     sectionAbout: "About",
-    aboutOne: "Hi! My background brings together business analysis, risk investigation, and technology, with a particular interest in software development, AI, and modern systems.",
-    aboutTwo: "With experience analyzing complex data and understanding user requirements, I enjoy exploring how technology can improve workflows and solve real-world problems. I'm naturally curious about emerging technologies and always looking to expand my skill set.",
+    aboutOne: "I work where business and technology meet. I hold an MSc in Management & Informatics, spent two years at Amazon investigating fraud and transaction risk, and I'm now completing a Dipl.-Ing. in Computer Science at JKU Linz, focusing on software engineering and applied AI.",
+    aboutTwo: "I like understanding what a business actually needs and then building the software that delivers it, whether that means gathering requirements with stakeholders or writing the Python myself.",
     sectionExperience: "Experience",
     experiencePeriod: "2019 – 2021",
     amazonTitle: "Transaction Risk Investigator",
     amazonCompany: "· Amazon, India",
-    amazonDesc:"Investigated high-risk transactions to mitigate fraud, identified emerging suspicious patterns, and generated performance reports to drive operational decisions.",
+    amazonDesc: "Investigated potential fraud and security risks in transactions, identified suspicious trends and reported them to management. Created and published weekly performance metrics reports that helped the team adjust and improve productivity, and worked with cross-functional teams to improve risk detection and escalations.",
     tagRisk: "Risk Assessment",
     tagAnalysis: "Fraud Investigation",
     tagOperations: "Operations",
     experiencePeriodn: "2016 – 2017",
-    netcommTitle: "Technical Consultant Intern",
+    netcommTitle: "Business Analyst Intern",
     netcommCompany: "· Netcomm Suisse, Switzerland",
-    netcommDesc: "Gathered cross-functional stakeholder requirements, conducted technical and cost-feasibility assessments for an online platform, and designed wireframes to drive IT solution selection.",
+    netcommDesc: "Ran a feasibility study for an online community platform: gathered stakeholder requirements through interviews and workshops, designed wireframes of the user journeys, and compared platforms with cost estimates to support management's IT decision.",
     netcommTagRequirements: "Requirements Analysis",
     netcommTagFeasibility: "Feasibility Analysis",
     netcommTagCost: "Cost-Benefit Analysis",
     sectionEducation: "Education",
     // Computer Science - Master's
-    current: "2024 - Present",
+    current: "2024 – Present",
     csTitle: "Diplom-Ingenieur (DI) in Computer Science",
     csUniversity: "Johannes Kepler University Linz, Austria",
     csDesc: "Focused on software engineering principles and applied AI, with an interest in developing practical applications and integrating AI into software systems.",
@@ -44,7 +44,7 @@ const translations = {
     tagTesting: "Software Testing",
 
     // Management and Informatics
-    completed: "2015 - 2018",
+    completed: "2015 – 2018",
     miTitle: "Master of Science (MSc) in Management and Informatics",
     miUniversity: "Università della Svizzera italiana, Switzerland",
     miDesc: "An interdisciplinary study of business management, information systems, business processes, and data-driven decision-making.",
@@ -61,11 +61,27 @@ const translations = {
     tagAlgo: "Data Structures & Algorithms",
     // Projects
     sectionProjects: "Projects",
+    navSkills: "Skills",
+    sectionSkills: "Skills",
+    skillsTechLabel: "Tech",
+    skillsAiLabel: "AI",
+    skillsBizLabel: "Business & Data",
+    skillsLangLabel: "Languages",
+    skillTesting: "Software Testing",
+    skillReqEng: "Requirements Engineering",
+    skillStakeholder: "Stakeholder Communication",
+    skillRisk: "Risk & Fraud Analysis",
+    skillReporting: "Reporting",
+    langEnglish: "English (fluent)",
+    langGerman: "German (A2, learning)",
 
     // Feature Miner
     featureCategory: "Software Development / AI",
     featureName: "Feature Miner – Git Commit Mining & Feature Prediction",
     featureDesc: "A Python web application that analyzes Git commits and uses large language models to identify software features, with an integrated review workflow and REST API integration.",
+    featureProblem: "Problem: In variant-rich software it is hard to know which features each commit touches, and labelling commits by hand is slow.",
+    featureBuilt: "What I built: A FastAPI web app that mines Git repositories, uses a local LLM (Ollama) to predict the features behind each commit, and lets a person review the predictions before they are pushed to the ECCO variability tool via its REST API.",
+    featureHow: "How it works: batch processing of commits, patch-based prompting so the model sees the actual code changes, and a human validation step before anything is saved.",
     viewGithub: "View on GitHub",
 
     // Current Master's Thesis
@@ -76,7 +92,7 @@ const translations = {
     // Previous Master's Thesis
     memoryCategory: "Master's Thesis / 2018",
     memoryName: "Secure Personal Memory Sharing",
-    memoryDesc: "Designed and evaluated a web interface prototype for the MemShare system as part of the RECALL research project. Conducted usability studies to identify user needs and opportunities for system improvements.",
+    memoryDesc: "Designed and evaluated a web interface prototype for the MemShare system, part of the EU-funded RECALL research project. Ran a user study with 20 participants to analyze user needs and document requirements for a human memory enhancement system.",
     tagUserResearch: "User Research",
     tagPrototyping: "Prototyping",
     tagUsability: "Usability Testing",
@@ -93,33 +109,33 @@ const translations = {
   },
   de: {
     skip: "Zum Inhalt springen",
-    role: "Wirtschaftsinformatik & Softwareentwicklung",
-    intro: "An der Schnittstelle von Wirtschaft und Technologie.",
+    role: "Software & Business Technology",
+    intro: "Software, die echte Geschäftsprobleme löst.",
     navAbout: "Über mich",
     navExperience: "Berufserfahrung",
     navEducation: "Ausbildung",
     navProjects: "Projekte",
     navCV: "Lebenslauf herunterladen",
-    basedIn: "In Österreich · Offen für Stellenangebote",
+    basedIn: "In Linz, Österreich · Offen für Tech- und IT/Business-Rollen",
     // About
     sectionAbout: "Über mich",
-    aboutOne: "Hallo! Mein beruflicher Hintergrund verbindet Business-Analyse, Risikountersuchung und Technologie. Mein besonderes Interesse gilt der Softwareentwicklung, künstlichen Intelligenz und modernen IT-Systemen.",
-    aboutTwo: "Mit meiner Erfahrung in der Analyse komplexer Daten und der Erfassung von Nutzeranforderungen beschäftige ich mich gerne damit, wie Technologie Arbeitsabläufe verbessern und praktische Probleme lösen kann. Ich bin neugierig auf neue Technologien und erweitere gerne meine Fähigkeiten.",
+    aboutOne: "Ich arbeite an der Schnittstelle von Wirtschaft und Technologie. Ich habe einen MSc in Management & Informatik, war zwei Jahre bei Amazon in der Betrugs- und Transaktionsrisikoprüfung tätig und studiere derzeit Informatik (Dipl.-Ing.) an der JKU Linz mit Schwerpunkt Software Engineering und angewandte KI.",
+    aboutTwo: "Ich verstehe gerne, was ein Unternehmen wirklich braucht, und entwickle dann die passende Software, von der Anforderungsanalyse mit Stakeholdern bis zur eigenen Umsetzung in Python.",
 
     // Experience
     sectionExperience: "Berufserfahrung",
     experiencePeriod: "2019 – 2021",
     amazonTitle: "Transaction Risk Investigator",
     amazonCompany: "· Amazon, Indien",
-    amazonDesc: "Untersuchte Transaktionen mit hohem Risiko zur Betrugsprävention, erkannte neue verdächtige Muster und erstellte Leistungsberichte als Grundlage für operative Entscheidungen.",
+    amazonDesc: "Untersuchte potenzielle Betrugs- und Sicherheitsrisiken bei Transaktionen, erkannte verdächtige Trends und berichtete sie an das Management. Erstellte wöchentliche Leistungsberichte, mit denen das Team seine Produktivität verbessern konnte, und arbeitete mit anderen Teams an besserer Risikoerkennung und Eskalation.",
     tagRisk: "Risikobewertung",
     tagAnalysis: "Betrugsuntersuchung",
     tagOperations: "Operative Prozesse",
 
     experiencePeriodn: "2016 – 2017",
-    netcommTitle: "Praktikant in der technischen Beratung",
+    netcommTitle: "Praktikant Business-Analyse",
     netcommCompany: "· Netcomm Suisse, Schweiz",
-    netcommDesc: "Erfasste bereichsübergreifend Anforderungen von Stakeholdern, prüfte die technische und wirtschaftliche Machbarkeit einer Online-Plattform und erstellte Wireframes zur Unterstützung der Auswahl einer IT-Lösung.",
+    netcommDesc: "Durchführung einer Machbarkeitsstudie für eine Online-Community-Plattform: Anforderungserhebung mit Stakeholdern in Interviews und Workshops, Wireframes der User Journeys sowie Plattformvergleich mit Kostenschätzungen als Entscheidungsgrundlage für das Management.",
     netcommTagRequirements: "Anforderungsanalyse",
     netcommTagFeasibility: "Machbarkeitsanalyse",
     netcommTagCost: "Kosten-Nutzen-Analyse",
@@ -128,7 +144,7 @@ const translations = {
     sectionEducation: "Ausbildung",
 
     // Computer Science - Master's
-    current: "2024 - heute",
+    current: "2024 – heute",
     csTitle: "Diplom-Ingenieur (DI) in Informatik",
     csUniversity: "Johannes Kepler Universität Linz, Österreich",
     csDesc: "Schwerpunkte in Software Engineering und angewandter KI, mit Interesse an der Entwicklung praktischer Anwendungen und der Integration von KI in Softwaresysteme.",
@@ -137,7 +153,7 @@ const translations = {
     tagTesting: "Softwaretests",
 
     // Management and Informatics
-    completed: "2015 - 2018",
+    completed: "2015 – 2018",
     miTitle: "Master of Science (MSc) in Management und Informatik",
     miUniversity: "Università della Svizzera italiana, Schweiz",
     miDesc: "Interdisziplinäres Studium der Unternehmensführung, Informationssysteme, Geschäftsprozesse und datenbasierten Entscheidungsfindung.",
@@ -155,11 +171,27 @@ const translations = {
 
     // Projects
     sectionProjects: "Projekte",
+    navSkills: "Kenntnisse",
+    sectionSkills: "Kenntnisse",
+    skillsTechLabel: "Technik",
+    skillsAiLabel: "KI",
+    skillsBizLabel: "Business & Daten",
+    skillsLangLabel: "Sprachen",
+    skillTesting: "Softwaretests",
+    skillReqEng: "Requirements Engineering",
+    skillStakeholder: "Stakeholder-Kommunikation",
+    skillRisk: "Risiko- & Betrugsanalyse",
+    skillReporting: "Reporting",
+    langEnglish: "Englisch (fließend)",
+    langGerman: "Deutsch (A2, in Ausbildung)",
 
     // Feature Miner
     featureCategory: "Softwareentwicklung / KI",
     featureName: "Feature Miner – Git-Commit-Analyse und Feature-Vorhersage",
     featureDesc: "Eine Python-Webanwendung, die Git-Commits analysiert und mithilfe großer Sprachmodelle Softwarefunktionen identifiziert. Die Anwendung verfügt über einen integrierten Validierungsprozess und eine REST-API-Integration.",
+    featureProblem: "Problem: In variantenreicher Software ist schwer erkennbar, welche Features ein Commit betrifft. Manuelles Zuordnen ist aufwendig.",
+    featureBuilt: "Umsetzung: Eine FastAPI-Webanwendung, die Git-Repositories analysiert, mit einem lokalen LLM (Ollama) Features je Commit vorhersagt und eine manuelle Prüfung ermöglicht, bevor die Ergebnisse per REST-API an das Variabilitätstool ECCO übertragen werden.",
+    featureHow: "Funktionsweise: Batch-Verarbeitung von Commits, Patch-basiertes Prompting, damit das Modell die tatsächlichen Codeänderungen sieht, und eine manuelle Validierung vor dem Speichern.",
     viewGithub: "Auf GitHub ansehen",
 
     // Current Master's Thesis
@@ -170,7 +202,7 @@ const translations = {
     // Previous Master's Thesis
     memoryCategory: "Masterarbeit / 2018",
     memoryName: "Sicherer Austausch persönlicher Erinnerungen",
-    memoryDesc: "Entwurf und Evaluation eines Weboberflächen-Prototyps für das MemShare-System im Rahmen des Forschungsprojekts RECALL. Durchführung von Usability-Studien zur Identifikation von Nutzeranforderungen und Verbesserungspotenzialen des Systems.",
+    memoryDesc: "Entwurf und Evaluierung eines Web-Interface-Prototyps für das MemShare-System im EU-geförderten Forschungsprojekt RECALL. Nutzerstudie mit 20 Teilnehmenden zur Analyse von Nutzerbedürfnissen und Dokumentation der Anforderungen an ein System zur Gedächtnisunterstützung.",
     tagUserResearch: "Nutzerforschung",
     tagPrototyping: "Prototyping",
     tagUsability: "Usability-Tests",
@@ -269,7 +301,7 @@ function setTheme(theme) {
   document.documentElement.dataset.theme = active;
   one('meta[name="theme-color"]')?.setAttribute(
     "content",
-    active === "dark" ? "#0c1424" : "#f8faff",
+    active === "dark" ? "#141615" : "#e8e6e1",
   );
 
   all("[data-theme-icon]").forEach((icon) => {
@@ -423,7 +455,7 @@ function initializeCursorGlow() {
   );
 }
 
-setTheme(getSaved("ja-portfolio-theme") || "dark");
+setTheme(getSaved("ja-portfolio-theme") || "light");
 setLanguage(getSaved("ja-portfolio-language") || "en");
 all("[data-lang]").forEach((button) => {
   button.addEventListener("click", () => setLanguage(button.dataset.lang));
