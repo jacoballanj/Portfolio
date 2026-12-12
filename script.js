@@ -8,7 +8,6 @@ const translations = {
   en: {
     skip: "Skip to content",
     role: "Software & Business Technology",
-    intro: "I connect business needs with technology, from analysing data and working with stakeholders to building software.",
     navAbout: "About",
     navExperience: "Experience",
     navEducation: "Education",
